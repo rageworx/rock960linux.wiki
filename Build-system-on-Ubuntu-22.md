@@ -7,8 +7,10 @@
 - Reload config,
     - `source $(ZSHRC or BASHRC or ..)`.
 
-## Ubuntu 22 don't need prebuilt packages
-- Install these deb packages through apt or apt-get.
+## Ubuntu 22 don't need prebuilt ubuntu live build packages
+- rock960linux repository has out-of-date packages.
+- Recommend to use latest tools for build u-boot, kernel, and rootfs.
+- Install these deb packages through apt or apt-get if you don't have yet.
     - dtc = `device-tree-compiler`.
     - python = `python3 pr 2`, `python-is-python3`.
     - ssl = `libdev-ssl`.
@@ -26,7 +28,7 @@
 ```
 lb_config --apt-indices false --apt-recommends false --apt-secure false --architectures arm64 --archive-areas main contrib non-free --backports false --binary-filesystem ext4 --binary-images tar --bootappend-live hostname=linaro-alip username=linaro --bootstrap-qemu-arch arm64 --bootstrap-qemu-static /usr/bin/qemu-aarch64-static --cache false --chroot-filesystem none --compression gzip --debootstrap-options --variant=minbase --include=apt-transport-https,gnupg --distribution buster --gzip-options -9 --rsyncable --iso-publisher Linaro; http://www.linaro.org/; linaro-dev@lists.linaro.org --iso-volume Linaro Buster $(date +%Y%m%d-%H:%M) --linux-flavours none --linux-packages none --mode debian --security true --system normal --updates true
 ```
-
+- Solve,
 - remove these parameters in config.
     1. `--debootstrap-options`
     1. `--variant=minbase`
