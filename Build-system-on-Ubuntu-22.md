@@ -12,7 +12,7 @@
 - Recommend to use latest tools for build u-boot, kernel, and rootfs.
 - Install these deb packages through apt or apt-get if you don't have yet.
     - dtc = `device-tree-compiler`.
-    - python = `python3 pr 2`, `python-is-python3`.
+    - python = `python3 or 2`, `python-is-python3`.
     - ssl = `libdev-ssl`.
     - ncurses = `libncurses-dev`.
     - elf = `libelf-dev`.
